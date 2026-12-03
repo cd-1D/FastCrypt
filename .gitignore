@@ -3,5 +3,6 @@ test.txt
 file.cr
 build/
 testFile/
+.vccode/
 
 

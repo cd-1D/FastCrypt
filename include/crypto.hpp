@@ -4,8 +4,9 @@
 #include <string>
 struct cryptResult
 {   
-    bool success;
-    std::vector<uint8_t> ciphertext;
+    bool successFile = true;
+    bool successKey = true;
+    std::vector<uint8_t> data;
 } ;
 
 cryptResult encrypt(std::vector<uint8_t> &buffer, const std::string &password);

@@ -8,6 +8,6 @@ private:
     std::streamsize sizeFile;
 
 public:
-    void encrFile(std::string directory, const std::string &password);
-    void decrFile(std::string directory, const std::string &password);
+    void encrFile(const std::string& directory, const std::string &password);
+    void decrFile(const std::string& directory, const std::string &password);
 };
