@@ -59,7 +59,8 @@ void file_manager::decrFile(const std::string &directory, const std::string &pas
     {
         sizeFile = file.tellg();
         file.seekg(0);
-        if(sizeFile <= 56){
+        if (sizeFile <= 56)
+        {
             std::cerr << "File read error\n";
             return;
         }
