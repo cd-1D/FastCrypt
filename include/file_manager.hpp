@@ -5,9 +5,9 @@
 class file_manager
 {
 private:
-    
     std::streamsize sizeFile;
+
 public:
-    void encrFile(std::string directory);
-    void crFile(std::string directory);
+    void encrFile(std::string directory, const std::string &password);
+    void decrFile(std::string directory, const std::string &password);
 };
