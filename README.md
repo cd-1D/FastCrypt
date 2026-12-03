@@ -4,7 +4,7 @@ git clone https://github.com/cd-1D/FastCrypt.git
 cd FastCrypt
 mkdir build
 cd build
-cmake ..
+cmake -B .
 cmake --build .
 ```
 
